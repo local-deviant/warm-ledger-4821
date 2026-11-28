@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth — Household Budget</title>
+<meta name="description" content="Hearth is the Rivera household's budget for November 2026: every dollar given a job, every bill tracked, every goal in sight.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/dashboard" aria-label="Hearth home">
+      <span class="brand-mark" aria-hidden="true">&#8962;</span>
+      <span class="brand-name">Hearth</span>
+      <span class="brand-sub">household budget</span>
+    </a>
+    <nav class="mainnav" aria-label="Sections">
+      <a data-nav="dashboard" href="#/dashboard">Dashboard</a>
+      <a data-nav="budget" href="#/budget">Budget</a>
+      <a data-nav="transactions" href="#/transactions">Transactions</a>
+      <a data-nav="goals" href="#/goals">Goals</a>
+      <a data-nav="bills" href="#/bills">Bills</a>
+      <a data-nav="reports" href="#/reports">Reports</a>
+    </nav>
+    <div class="household">
+      <span class="household-label">November 2026</span>
+      <span class="household-name">The Rivera household</span>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="app" aria-live="polite"></main>
+<footer class="wrap footer">
+  <p>Hearth is where the Rivera household keeps its money straight — income, spending, bills and goals for November 2026, all in one place. The figures are the household's own records and live in this browser only; nothing leaves your computer.</p>
+  <p><a href="#/dashboard">Dashboard</a> &middot; <a href="#/budget">Budget</a> &middot; <a href="#/transactions">Transactions</a> &middot; <a href="#/goals">Goals</a> &middot; <a href="#/bills">Bills</a> &middot; <a href="#/reports">Reports</a></p>
+  <p><button class="linklike" id="reset-data" type="button">Reset demo data</button> &middot; An original site, built for the make.fun household budget bounty.</p>
+</footer>
+<script src="data.js"></script>
+<script src="store.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
